@@ -1,13 +1,37 @@
 # RobotTransformation
 
-RobotTransformation is the planned product monorepo for RX: a vendor-neutral platform for heterogeneous robots, equipment, and services.
+RobotTransformation is the planned product monorepo for RX: a vendor-neutral platform connecting heterogeneous robots, equipment, and services through common task, authority, state, result, and recovery contracts.
 
-Current scope: repository migration planning and delivery tracking. Source import, release validation, and cutover are not completed by publishing this wiki. Physical operation is outside this work.
+**Current scope: repository migration planning and delivery tracking.** Source import, release validation, and repository cutover have separate completion gates. Publishing this wiki does not complete those gates or establish physical operating readiness.
 
-[Delivery project](https://github.com/users/jack0682/projects/10) · [Milestones](https://github.com/jack0682/RobotTransformation/milestones) · [Labels](https://github.com/jack0682/RobotTransformation/labels)
+[Open the delivery project](https://github.com/users/jack0682/projects/10) · [Milestones](https://github.com/jack0682/RobotTransformation/milestones) · [Labels](https://github.com/jack0682/RobotTransformation/labels)
 
-The wiki is a navigation and working-policy guide. Normative contracts and acceptance evidence retain their own source and review process. Existing evidence remains in [rx_docs](https://github.com/jack0682/rx_docs).
+## Start here
 
-The preserved F2 CP2 acceptance run remains NOT ACCEPTED. This setup does not retry, settle, release, or replace the original uncertain operation.
+| Guide | Purpose |
+|---|---|
+| [Project workflow](Project-Workflow) | How work enters and moves through **RobotTransformation — Delivery** |
+| [Milestones and labels](Milestones-and-Labels) | Migration sequence, priorities, and issue classification |
+| [Repository migration](Repository-Migration) | Snapshot import, preserved history, staged cutover, and rollback boundaries |
+| [Evidence and acceptance](Evidence-and-Acceptance) | What a result supports and who may accept it |
+| [Architecture map](Architecture-Map) | Core responsibilities, internal dependencies, and SDK surfaces |
 
-Additional workflow, milestone, label, migration, evidence, and architecture pages are being published as part of this setup.
+## Sources of authority
+
+The [RobotTransformation repository](https://github.com/jack0682/RobotTransformation) will own current product source, current documentation, contracts, and release definitions after their migration gates pass. Those future files are not linked here before they exist.
+
+The [rx_docs repository](https://github.com/jack0682/rx_docs) remains the evidence and historical-document repository. During migration, its pinned documents remain the source for the current product direction:
+
+- [Product definition](https://github.com/jack0682/rx_docs/blob/4384ed49e384c53e645f71757ce597292b928eb6/docs/01_product_definition.md)
+- [Framework master plan](https://github.com/jack0682/rx_docs/blob/4384ed49e384c53e645f71757ce597292b928eb6/docs/42_framework_master_plan.md)
+- [Core charter](https://github.com/jack0682/rx_docs/blob/4384ed49e384c53e645f71757ce597292b928eb6/docs/43_core_charter.md)
+
+This wiki is a navigation and working-policy guide. It is not the normative contract source, a substitute for accepted evidence, or an alternate implementation-status ledger. Issues and the delivery project link to the controlling source and evidence for each item.
+
+## Preserved CP2 boundary
+
+The earlier F2′ CP2 precheck and the later rejected acceptance run are different records. The later diagnosis records **CP2 NOT ACCEPTED, CP3 NOT STARTED**, with the original uncertain operation and resource hold preserved. Its source is an unmerged documentation WIP commit; it is not the merged develop baseline. The migration proceeds in parallel without changing that preserved environment. See [Evidence and acceptance](Evidence-and-Acceptance) for the two immutable records and their scope.
+
+## Tracking policy
+
+These pages define the initial **tracking policy v1**. They apply to issue and project organization. Changes to product semantics still require the product contract and review process; a wiki edit cannot approve such a change.
