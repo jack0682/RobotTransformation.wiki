@@ -2,7 +2,7 @@
 
 RX connects heterogeneous components through shared responsibility and execution contracts. Repository boundaries support development; they do not define runtime authority, safety qualification, or every core boundary.
 
-The controlling baseline is the pinned [core charter](https://github.com/jack0682/rx_docs/blob/4384ed49e384c53e645f71757ce597292b928eb6/docs/43_core_charter.md) and [framework master plan](https://github.com/jack0682/rx_docs/blob/4384ed49e384c53e645f71757ce597292b928eb6/docs/42_framework_master_plan.md). The table below is a migration guide, not a replacement for those contracts.
+The controlling baseline is the pinned [core charter](https://github.com/jack0682/RobotTransformation/blob/6950d1e35f2b729c5d55877d74127fea529cf95c/docs/43_core_charter.md) and [framework master plan](https://github.com/jack0682/RobotTransformation/blob/6950d1e35f2b729c5d55877d74127fea529cf95c/docs/42_framework_master_plan.md). The table below is a migration guide, not a replacement for those contracts.
 
 ## Responsibilities and development location
 
@@ -35,7 +35,7 @@ Device/native providers and operating infrastructure
 
 Packages supply capabilities and native facts. They do not approve themselves, settle UNKNOWN, bypass the Host gate, or infer resource handover from process exit alone.
 
-The first monorepo import retains the existing component layout. Later layout work makes dependencies clearer without treating directory names as proof that a boundary has become public or independently replaceable.
+The validated monorepo retains the existing Platform and Solutions code subtrees and two Cargo workspaces. Product documentation and semantic contracts have already moved to their canonical locations through M4. Later layout work makes dependencies clearer without treating directory names as proof that a boundary has become public or independently replaceable.
 
 ## Three SDK surfaces
 

@@ -31,13 +31,13 @@ Package verification, registration, review, qualification, activation, and execu
 
 The merged baseline contains a [successful CP2 precheck and acceptance handoff](https://github.com/jack0682/rx_docs/blob/4384ed49e384c53e645f71757ce597292b928eb6/references/2026-10-05-f2-checkpoint2/RUN_CP2.md). That record explicitly did not establish user acceptance.
 
-A later [CP2 acceptance-failure diagnosis](https://github.com/jack0682/rx_docs/blob/293aff75e49fe1551adbdefe9090c314f94bcb57/references/2026-10-05-f2-cp2-not-accepted/DIAGNOSIS.md), at an **unmerged documentation WIP commit**, records the rejected acceptance run. Its accompanying [cost and status record, section 24](https://github.com/jack0682/rx_docs/blob/293aff75e49fe1551adbdefe9090c314f94bcb57/docs/implementation/framework_extension_cost.md) records CP2 not accepted, CP3 not started, and the retained UNKNOWN/resource hold. The precheck remains historical evidence; it is not relabeled as acceptance.
+A later [CP2 acceptance-failure diagnosis](https://github.com/jack0682/rx_docs/blob/293aff75e49fe1551adbdefe9090c314f94bcb57/references/2026-10-05-f2-cp2-not-accepted/DIAGNOSIS.md), preserved at its original commit and subsequently published unchanged through [rx_docs #118](https://github.com/jack0682/rx_docs/pull/118), records the rejected acceptance run. Its accompanying [cost and status record, section 24](https://github.com/jack0682/rx_docs/blob/293aff75e49fe1551adbdefe9090c314f94bcb57/docs/implementation/framework_extension_cost.md) records CP2 not accepted, CP3 not started, and the retained UNKNOWN/resource hold. The precheck remains historical evidence; it is not relabeled as acceptance.
 
 These are source records, not a live inspection of the preserved environment. Migration work does not modify that environment. Preserve the original Run, request, operation, invocation, evidence, resource hold, and recorded environment changes. `SEND_ENTERED` is not native-entry proof. Missing completion evidence must not be converted into `NO_EFFECT`, permission to replay, or resource release.
 
 ## Storage and citation
 
-Accepted evidence and historical source records belong in rx_docs, with immutable commit/path links. Current code and current normative documents move to RobotTransformation only through their migration gates. The wiki links to those records; it does not become an evidence archive or normative source.
+Successful, failed, rejected, UNKNOWN and historical source records belong in rx_docs, with immutable commit/path links. Current canonical documentation and semantic contracts are now in RobotTransformation after M4 verification. The [evidence charter](https://github.com/jack0682/rx_docs/blob/c436caaad4ef87b00d572c96e1efdc5ec90108cd/references/EVIDENCE_CHARTER.md) defines intake and preservation. The wiki links to those records; it does not become an evidence archive or normative source.
 
 When a document moves, retain its original citation and record the new current location separately. A checksum proves content consistency; publisher authenticity, execution authority, and acceptance require their own evidence.
 

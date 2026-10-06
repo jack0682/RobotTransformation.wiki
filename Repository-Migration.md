@@ -4,11 +4,15 @@ The selected target is [jack0682/RobotTransformation](https://github.com/jack068
 
 ## Verified execution checkpoint — 2026-10-07
 
-M0 preservation, M1 signed bootstrap/governance and M2 byte-identical import have passed their bounded technical checks. [Issue #1](https://github.com/jack0682/RobotTransformation/issues/1) records the preservation scope and limits. It remains open with Acceptance Pending; agent verification is not maintainer acceptance.
+M0 preservation, M1 signed bootstrap/governance, M2 exact source import, M3 full required CI and M4 canonical documentation/evidence ownership have passed their technical checks. [Issue #1](https://github.com/jack0682/RobotTransformation/issues/1) records preservation limits; its acceptance field is not fabricated from agent verification.
 
-The import [PR #3](https://github.com/jack0682/RobotTransformation/pull/3) merged as `4415ec17485ebc128b9339dfe8c6c8b4ff826a0c`. Its 1,718 imported source leaves preserve the frozen source blobs and modes. The M2 checks establish source fidelity, SDK parity and static identities, not compiled/runtime qualification. Full M3 product validation is now being connected on isolated Linux runners.
+- [PR #3](https://github.com/jack0682/RobotTransformation/pull/3): 1,718 source leaves imported with exact blob bytes and modes.
+- [PR #4](https://github.com/jack0682/RobotTransformation/pull/4): full Rust, clients, UI, native refusal, signing, integrity, compiled identity and same-candidate/old-pinned skills checks on isolated Linux runners.
+- [PR #5](https://github.com/jack0682/RobotTransformation/pull/5): canonical documentation at `6950d1e35f2b729c5d55877d74127fea529cf95c`, with unchanged hash-bound bytes and exact historical origins.
+- [rx_docs #118](https://github.com/jack0682/rx_docs/pull/118): original rejected-CP2 diagnosis published unchanged.
+- [rx_docs #119](https://github.com/jack0682/rx_docs/pull/119): evidence charter and ownership guidance; original normative documents and Run records preserved.
 
-The execution request covers the saved plan through its bounded M8 improvements. T1 and T2 remain distinct milestones. Original CP2 acceptance is unchanged, and neither legacy repository has been archived by these first stages.
+M5 SDK/distribution work is being prepared. T1 cutover, T2 layout and the bounded M8 implementation remain incomplete. `main` has not been promoted, P/S have not been archived, and original CP2 acceptance is unchanged.
 
 ## History and source policy
 
@@ -43,11 +47,11 @@ Internal layout changes and SDK source-copy removal follow separate gates. Sourc
 
 ## Documents, links, and the compatibility projection
 
-Current canonical product documentation will move into the new source repository through M4. Historical documents and evidence stay in rx_docs. Until M4 passes, follow the pinned documents linked from [Home](Home).
+M4 moved current canonical product documentation into `docs/` and semantic contracts into `contracts/semantic/` and `contracts/cell-operations/`. Historical documents and evidence stay in rx_docs. Follow [Home](Home) for the verified canonical checkpoint and current navigation.
 
 Ordinary current-document links are corrected to their new owners. Historical references retain their original repository, commit, path, and meaning. Frozen hash-bound documents are not casually edited to repair relative navigation.
 
-M4 includes a narrow immutable compatibility projection: **two JSON files totaling 2,852 bytes**, retained only to keep the identified hash-bound relative references resolvable. Its exact paths and hashes must be recorded and checked in the migration manifest. This is a fixed historical projection, not a second writable evidence store. It must not grow into a general copy of rx_docs references.
+M4 retains **two exact historical JSON files totaling 2,852 bytes** and adds **two navigation-only Markdown pages totaling 1,308 bytes** for the uneditable relative links in the hash-bound workflow README. Their exact paths and hashes are checked in the canonical document map. The Markdown pages route to current and historical documents; they are not content mirrors or normative replacements. This finite compatibility set is not a second writable evidence store.
 
 ## CP2 and rollback
 
