@@ -12,7 +12,15 @@ M0 preservation, M1 signed bootstrap/governance, M2 exact source import, M3 full
 - [rx_docs #118](https://github.com/jack0682/rx_docs/pull/118): original rejected-CP2 diagnosis published unchanged.
 - [rx_docs #119](https://github.com/jack0682/rx_docs/pull/119): evidence charter and ownership guidance; original normative documents and Run records preserved.
 
-M5 SDK/distribution work is being prepared. T1 cutover, T2 layout and the bounded M8 implementation remain incomplete. `main` has not been promoted, P/S have not been archived, and original CP2 acceptance is unchanged.
+[M5 PR #6](https://github.com/jack0682/RobotTransformation/pull/6) is in progress. Its first candidate failed; the failed attempts are retained and no consumer acceptance is claimed. T1 cutover, T2 layout and the bounded M8 implementation remain incomplete. `main` has not been promoted, P/S have not been archived, and original CP2 acceptance is unchanged.
+
+## First M5 candidate — failed, not accepted
+
+Candidate `314c9f323a7dd8865a3f9e2b1347325684858c8e` failed [M5 run 37522256561, attempt 1](https://github.com/jack0682/RobotTransformation/actions/runs/37522256561). The amd64 producer completed distribution building and then reported ambiguous wheel metadata. A parser defect involving nested vendored metadata was identified; the exact wheel in the failed runner was not recorded in the approved evidence. The arm64 producer failed during `build-solutions`; its internal failure cause remains unknown because raw logs were not approved for publication. SDK and installed-runtime consumers were skipped.
+
+The same candidate also failed [normal PR CI 37522256416](https://github.com/jack0682/RobotTransformation/actions/runs/37522256416): two workflow simulation tests reported `NativeUnknown("Python result unknown")`. A passing push run on the same head does not erase that failure. A separate observer-only Linux projection is being prepared to preserve bounded failure receipts without changing canonical product source, time limits or UNKNOWN semantics.
+
+Private-value publication checks remain fail-closed. A diagnostic projection must provide useful failure evidence without exposing private fixtures. Corrections will be new signed commits and new candidate runs; the first failed attempts remain part of the evidence. M5, CI and DCO are still required checks. Release provenance signing, compatibility claims and owner acceptance remain separate gates.
 
 ## History and source policy
 
