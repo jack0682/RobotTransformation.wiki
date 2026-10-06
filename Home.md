@@ -2,7 +2,9 @@
 
 RobotTransformation is the product monorepo being established for RX: a vendor-neutral platform connecting heterogeneous robots, equipment, and services through common task, authority, state, result, and recovery contracts.
 
-**Current scope: M0–M4 technical gates passed; the first M5 SDK/distribution candidate failed and is being diagnosed.** [PR #4](https://github.com/jack0682/RobotTransformation/pull/4) established the full product CI union, and [PR #5](https://github.com/jack0682/RobotTransformation/pull/5) established canonical documentation and contract locations. Release, cutover, physical layout and bounded module changes remain separate gates. `main` is still the source-free bootstrap; the validated integration source is on `develop`. No physical operating readiness or CP2 acceptance is implied.
+**Current scope: M0–M4 technical gates passed; M5 SDK/distribution verification remains open.** [PR #4](https://github.com/jack0682/RobotTransformation/pull/4) established the full product CI union, and [PR #5](https://github.com/jack0682/RobotTransformation/pull/5) established canonical documentation and contract locations. Release, cutover, physical layout and bounded module changes remain separate gates. `main` is still the source-free bootstrap; the validated integration source is on `develop`. No physical operating readiness or CP2 acceptance is implied.
+
+The latest verified contribution is `116707c80ad9783d9a69f8f2963ef58fcdc7b889` in [PR #6](https://github.com/jack0682/RobotTransformation/pull/6). Its required CI and DCO passed. A separate advisory run exercised two simulation tests successfully, but did not reproduce or resolve the earlier NativeUnknown failure. M5 artifact production and consumers remain separate requirements. See [Repository migration](Repository-Migration) for exact run references and limits.
 
 [Open the delivery project](https://github.com/users/jack0682/projects/10) · [Milestones](https://github.com/jack0682/RobotTransformation/milestones) · [Labels](https://github.com/jack0682/RobotTransformation/labels)
 

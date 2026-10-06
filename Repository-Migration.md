@@ -14,6 +14,14 @@ M0 preservation, M1 signed bootstrap/governance, M2 exact source import, M3 full
 
 [M5 PR #6](https://github.com/jack0682/RobotTransformation/pull/6) is in progress. Its first candidate failed; the failed attempts are retained and no consumer acceptance is claimed. T1 cutover, T2 layout and the bounded M8 implementation remain incomplete. `main` has not been promoted, P/S have not been archived, and original CP2 acceptance is unchanged.
 
+## Current M5 contribution — 2026-10-07
+
+[Contribution `116707c`](https://github.com/jack0682/RobotTransformation/commit/116707c80ad9783d9a69f8f2963ef58fcdc7b889) corrects the advisory runner's report-field mismatch and aligns contribution guidance with the existing CI/M5/DCO requirements. [Required CI 37544379532](https://github.com/jack0682/RobotTransformation/actions/runs/37544379532) and DCO passed for this exact head. [M5 37544379611](https://github.com/jack0682/RobotTransformation/actions/runs/37544379611) remains the separate artifact-and-consumer gate; an earlier candidate's result cannot substitute for it.
+
+[Advisory run 37542532889](https://github.com/jack0682/RobotTransformation/actions/runs/37542532889) failed before Cargo was invoked because the diagnostic tool expected `changes` instead of the frozen report's `changed` field. That tool defect was corrected without changing the frozen calculator or product source. [Advisory run 37544379529](https://github.com/jack0682/RobotTransformation/actions/runs/37544379529) then ran the two simulation tests once against the immutable `314c9f3` source plus one observer-only test projection: both passed, with zero filtered tests, in 14.44 seconds.
+
+The advisory source context remains explicitly `UNKNOWN_CONTEXT_CHANGED`; all 15 named identity records and SDK records matched, but this is not a passing production identity gate or M5 acceptance. No failed fixture was produced in this trial, so the original NativeUnknown root cause is **UNKNOWN_NOT_REPRODUCED**, not repaired or reclassified. The original failed CI and M5 attempts remain preserved. No time limit, native-entry, completion or UNKNOWN policy changed.
+
 ## First M5 candidate — failed, not accepted
 
 Candidate `314c9f323a7dd8865a3f9e2b1347325684858c8e` failed [M5 run 37522256561, attempt 1](https://github.com/jack0682/RobotTransformation/actions/runs/37522256561). The amd64 producer completed distribution building and then reported ambiguous wheel metadata. A parser defect involving nested vendored metadata was identified; the exact wheel in the failed runner was not recorded in the approved evidence. The arm64 producer failed during `build-solutions`; its internal failure cause remains unknown because raw logs were not approved for publication. SDK and installed-runtime consumers were skipped.
