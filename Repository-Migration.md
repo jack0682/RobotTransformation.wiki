@@ -1,6 +1,14 @@
 # Repository migration
 
-The selected target is [jack0682/RobotTransformation](https://github.com/jack0682/RobotTransformation) for current product development, with [rx_docs](https://github.com/jack0682/rx_docs) retained and reorganized for evidence and historical material. This page describes the approved direction and planned gates; it does not report completed import or cutover.
+The selected target is [jack0682/RobotTransformation](https://github.com/jack0682/RobotTransformation) for current product development, with [rx_docs](https://github.com/jack0682/rx_docs) retained and reorganized for evidence and historical material. This page describes the approved direction and gate definitions. The current verified execution checkpoint is recorded below; cutover has not completed.
+
+## Verified execution checkpoint — 2026-10-07
+
+M0 preservation, M1 signed bootstrap/governance and M2 byte-identical import have passed their bounded technical checks. [Issue #1](https://github.com/jack0682/RobotTransformation/issues/1) records the preservation scope and limits. It remains open with Acceptance Pending; agent verification is not maintainer acceptance.
+
+The import [PR #3](https://github.com/jack0682/RobotTransformation/pull/3) merged as `4415ec17485ebc128b9339dfe8c6c8b4ff826a0c`. Its 1,718 imported source leaves preserve the frozen source blobs and modes. The M2 checks establish source fidelity, SDK parity and static identities, not compiled/runtime qualification. Full M3 product validation is now being connected on isolated Linux runners.
+
+The execution request covers the saved plan through its bounded M8 improvements. T1 and T2 remain distinct milestones. Original CP2 acceptance is unchanged, and neither legacy repository has been archived by these first stages.
 
 ## History and source policy
 

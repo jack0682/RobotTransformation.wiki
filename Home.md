@@ -1,8 +1,8 @@
 # RobotTransformation
 
-RobotTransformation is the planned product monorepo for RX: a vendor-neutral platform connecting heterogeneous robots, equipment, and services through common task, authority, state, result, and recovery contracts.
+RobotTransformation is the product monorepo being established for RX: a vendor-neutral platform connecting heterogeneous robots, equipment, and services through common task, authority, state, result, and recovery contracts.
 
-**Current scope: repository migration planning and delivery tracking.** Source import, release validation, and repository cutover have separate completion gates. Publishing this wiki does not complete those gates or establish physical operating readiness.
+**Current scope: migration execution, with M0–M2 technical checks passed and M3 full product CI in progress.** The signed bootstrap and bounded source import are delivered in [PR #2](https://github.com/jack0682/RobotTransformation/pull/2) and [PR #3](https://github.com/jack0682/RobotTransformation/pull/3). Canonical documentation transfer, release validation, cutover, layout and planned module-boundary work have further gates. Publishing this wiki does not complete those gates or establish physical operating readiness.
 
 [Open the delivery project](https://github.com/users/jack0682/projects/10) · [Milestones](https://github.com/jack0682/RobotTransformation/milestones) · [Labels](https://github.com/jack0682/RobotTransformation/labels)
 
