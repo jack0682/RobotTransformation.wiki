@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Product goal and roadmap|Product-Roadmap]]
+- [[Sprint forecast|Sprint-Plan]]
 - [[Project workflow|Project-Workflow]]
 - [[Milestones and labels|Milestones-and-Labels]]
 - [[Repository migration|Repository-Migration]]

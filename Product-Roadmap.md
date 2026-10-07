@@ -2,6 +2,8 @@
 
 [Product goal #25](https://github.com/jack0682/RobotTransformation/issues/25) is the outcome index. The goal is an operable, installable RX software draft: a solo SI developer/operator configures, simulates, changes and recovers supported heat-treatment workflows with almost no manual code.
 
+[Twelve-window rolling sprint forecast](Sprint-Plan): near-term task proposals and conditional later goals. This is not a completion-date promise.
+
 ## Now / Next / Later
 
 - **Now:** DRAFT-M0–M1. Sprint 1, October 7–13, has one user-visible goal and six leaf work items #13–#18. The overnight technical handoff remains the immediate request; the weekly window does not defer it.
