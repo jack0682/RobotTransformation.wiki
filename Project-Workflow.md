@@ -65,12 +65,12 @@ Views present the same items. Do not create duplicate issues for another view. A
 
 Preserve incomplete, failed, and rejected attempts. Do not manufacture a passing result by replacing a held operation or changing the accepted scope without recording the decision.
 
-## Weekly sprint policy — 2026-10-07
+## Three-day sprint policy — 2026-10-07
 
-One-week planning cadence; accountable owner: jack0682. Sprint dates are planning windows, not release deadlines or authorization to expand scope.
+Three-day planning cadence; accountable owner: jack0682. Sprint dates are planning windows, not release deadlines or authorization to expand scope.
 
-## Sprint 1: October 7–13, 2026
-DRAFT-M0–M1 only: select/configure/save/reopen the material alignment and regrasp Task, execute through the existing RX simulation runtime, and inspect results on the same graph. Issues #13–#18 form this sprint. M2+ remains uncommitted backlog. A weekly window does not postpone the requested overnight technical handoff.
+## Sprint 1: October 7–9, 2026
+DRAFT-M0–M1 only: select/configure/save/reopen the material alignment and regrasp Task, execute through the existing RX simulation runtime, and inspect results on the same graph. Issues #13–#18 form this sprint. M2+ remains uncommitted backlog. A three-day window does not postpone the requested overnight technical handoff.
 
 ## Views
 - [Current sprint](https://github.com/users/jack0682/projects/10/views/1): `sprint:@current`, grouped by Status.
@@ -89,7 +89,7 @@ Done: implementation, applicable checks, evidence and handoff are complete; requ
 ## Planning fields
 Priority: P0 active integrity/custody/security incident; P1 blocks the agreed sprint outcome; P2 normal planned work; P3 optional. Size: XS/S/M/L/XL, provisional relative complexity and uncertainty, not hours. Milestone is the acceptance outcome; Sprint is the planning window. Current six items: P1, five M and one S. Future scope stays unscheduled until refined and authorized.
 
-## Weekly routine
+## Three-day routine
 Plan: select authorized work, state a sprint goal and assign Sprint/owner/size. Daily: record evidence, blocker and next action. Review: demonstrate the actual user workflow and negative cases. Retrospective: record one improvement and carry unfinished work explicitly. Do not invent velocity before completed sprint data exists.
 
 ## Automation

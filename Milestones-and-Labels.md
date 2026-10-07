@@ -68,7 +68,7 @@ These 18 labels are the managed vocabulary. Existing auxiliary defaults such as 
 
 `DRAFT-M0` through `DRAFT-M7` are product acceptance milestones defined by `docs/48_draft_product_milestones.md`; `MIG-*` retains migration meaning. Never transfer migration completion into product acceptance.
 
-The Project's `Sprint` iteration field has a one-week cadence. Sprint 1 (October 7–13) contains only DRAFT-M0–M1 issues #13–#18. Future product work and issues #10–#12 remain unscheduled backlog. Iteration dates are planning windows, not milestone due dates, release commitments or expanded authorization.
+The Project's `Sprint` iteration field has a three-day cadence. Sprint 1 (October 7–9) contains only DRAFT-M0–M1 issues #13–#18. Future product work and issues #10–#12 remain unscheduled backlog. Iteration dates are planning windows, not milestone due dates, release commitments or expanded authorization.
 
 Use `Size` XS/S/M/L/XL for provisional relative complexity and uncertainty. Split L/XL before Ready. Keep Priority in the existing P0–P3 field, Status in the existing workflow field and Acceptance separate. Do not introduce duplicate sprint/status/priority labels. By Ready, retain one type label, one or two area labels, an owner, milestone and explicit acceptance criteria.
 

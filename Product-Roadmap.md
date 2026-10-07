@@ -6,7 +6,7 @@
 
 ## Now / Next / Later
 
-- **Now:** DRAFT-M0–M1. Sprint 1, October 7–13, has one user-visible goal and six leaf work items #13–#18. The overnight technical handoff remains the immediate request; the weekly window does not defer it.
+- **Now:** DRAFT-M0–M1. Sprint 1, October 7–9, has one user-visible goal and six leaf work items #13–#18. The overnight technical handoff remains the immediate request; the three-day window does not defer it.
 - **Next:** refine DRAFT-M2 after the actual M1 demonstration and acceptance. Do not preassign a date or silently begin it.
 - **Later:** DRAFT-M3–M7. These are directional outcomes, refined as evidence accumulates. One milestone may span several sprints; a completed sprint is not automatic authorization for the next milestone.
 
