@@ -60,3 +60,14 @@ Priority does not authorize a destructive action or bypass a check. A blocked P0
 - `gate:acceptance` — An explicit maintainer acceptance checkpoint applies. Set Acceptance to Pending until the decision is recorded, and retain the label after acceptance for traceability.
 
 These 18 labels are the managed vocabulary. Existing auxiliary defaults such as `duplicate`, `good first issue`, `help wanted`, `invalid`, and `wontfix` may remain; they do not replace the required type label. Keeping a label available is not a statement that a migration item is suitable for a new contributor.
+
+
+## Product sprints — 2026-10-07
+
+`DRAFT-M0` through `DRAFT-M7` are product acceptance milestones defined by `docs/48_draft_product_milestones.md`; `MIG-*` retains migration meaning. Never transfer migration completion into product acceptance.
+
+The Project's `Sprint` iteration field has a one-week cadence. Sprint 1 (October 7–13) contains only DRAFT-M0–M1 issues #13–#18. Future product work and issues #10–#12 remain unscheduled backlog. Iteration dates are planning windows, not milestone due dates, release commitments or expanded authorization.
+
+Use `Size` XS/S/M/L/XL for provisional relative complexity and uncertainty. Split L/XL before Ready. Keep Priority in the existing P0–P3 field, Status in the existing workflow field and Acceptance separate. Do not introduce duplicate sprint/status/priority labels. By Ready, retain one type label, one or two area labels, an owner, milestone and explicit acceptance criteria.
+
+See [Project workflow](Project-Workflow) and the [Sprint planning view](https://github.com/users/jack0682/projects/10/views/5) for WIP, review, retrospective and carryover rules.
