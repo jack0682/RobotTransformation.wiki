@@ -1,3 +1,5 @@
+> Current product outcomes and migration dispositions are indexed in [Product roadmap](Product-Roadmap). `type:epic` marks an outcome container with native sub-issues; do not count parent and child as separate delivery. DRAFT-M0–M7 remain open. MIG-1/2/4 are closed for scoped technical delivery; MIG-3 is superseded and MIG-5 deferred, not passed. MIG-0 remains open.
+
 # Milestones and labels
 
 Milestones identify migration gates. Project Status shows delivery state, Priority shows urgency, and Acceptance records a separate decision. Do not duplicate those fields with phase, status, or priority labels.

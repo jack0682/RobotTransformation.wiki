@@ -1,3 +1,5 @@
+> Current disposition (2026-10-07): approved T1-prime source-home cutover completed. main and develop contain product source; original P/S repositories are preserved archives. SDK/distribution validation failed and remains product work #12; PR #6 is parked. D7 off-device destination and preservation acceptance remain open in #1. Identity-aware layout remains deferred in #27. The historical execution records below remain evidence, not instructions to resume migration. See [Product roadmap](Product-Roadmap) for the current milestone disposition.
+
 # Repository migration
 
 The selected target is [jack0682/RobotTransformation](https://github.com/jack0682/RobotTransformation) for current product development, with [rx_docs](https://github.com/jack0682/rx_docs) retained and reorganized for evidence and historical material. This page describes the approved direction and gate definitions. The current verified execution checkpoint is recorded below; cutover has not completed.

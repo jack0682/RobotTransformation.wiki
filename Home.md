@@ -2,18 +2,18 @@
 
 RobotTransformation is the product monorepo being established for RX: a vendor-neutral platform connecting heterogeneous robots, equipment, and services through common task, authority, state, result, and recovery contracts.
 
-**Current scope: M0–M4 technical gates passed; M5 SDK/distribution verification remains open.** [PR #4](https://github.com/jack0682/RobotTransformation/pull/4) established the full product CI union, and [PR #5](https://github.com/jack0682/RobotTransformation/pull/5) established canonical documentation and contract locations. Release, cutover, physical layout and bounded module changes remain separate gates. `main` is still the source-free bootstrap; the validated integration source is on `develop`. No physical operating readiness or CP2 acceptance is implied.
+**Current focus: DRAFT-M0–M1 product delivery.** The approved source-home cutover is complete; product source is on both main and develop. SDK/distribution verification remains unresolved and continues as #12; the old PR #6 is parked. CP2 remains unaccepted. Historical milestone closure does not change those outcomes.
 
-The latest verified contribution is `116707c80ad9783d9a69f8f2963ef58fcdc7b889` in [PR #6](https://github.com/jack0682/RobotTransformation/pull/6). Its required CI and DCO passed. A separate advisory run exercised two simulation tests successfully, but did not reproduce or resolve the earlier NativeUnknown failure. M5 artifact production and consumers remain separate requirements. See [Repository migration](Repository-Migration) for exact run references and limits.
+Start with the [product goal and agile roadmap](Product-Roadmap), [goal #25](https://github.com/jack0682/RobotTransformation/issues/25) and current Sprint. Product milestones M0–M7 are distinct from historical MIG milestones. The roadmap records Now/Next/Later, entry/exit criteria, dependencies and review cadence.
 
-[Open the delivery project](https://github.com/users/jack0682/projects/10) · [Milestones](https://github.com/jack0682/RobotTransformation/milestones) · [Labels](https://github.com/jack0682/RobotTransformation/labels)
+[Open the sprint project](https://github.com/users/jack0682/projects/10) · [Milestones](https://github.com/jack0682/RobotTransformation/milestones) · [Labels](https://github.com/jack0682/RobotTransformation/labels)
 
 ## Start here
 
 | Guide | Purpose |
 |---|---|
-| [Project workflow](Project-Workflow) | How work enters and moves through **RobotTransformation — Delivery** |
-| [Milestones and labels](Milestones-and-Labels) | Migration sequence, priorities, and issue classification |
+| [Project workflow](Project-Workflow) | How work enters and moves through **RobotTransformation — Sprints** |
+| [Milestones and labels](Milestones-and-Labels) | Product outcomes, migration disposition, priorities and issue classification |
 | [Repository migration](Repository-Migration) | Snapshot import, preserved history, staged cutover, and rollback boundaries |
 | [Evidence and acceptance](Evidence-and-Acceptance) | What a result supports and who may accept it |
 | [Architecture map](Architecture-Map) | Core responsibilities, internal dependencies, and SDK surfaces |
