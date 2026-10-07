@@ -1,4 +1,4 @@
-> Current product outcomes and migration dispositions are indexed in [Product roadmap](Product-Roadmap). `type:epic` marks an outcome container with native sub-issues; do not count parent and child as separate delivery. DRAFT-M0–M7 remain open. MIG-1/2/4 are closed for scoped technical delivery; MIG-3 is superseded and MIG-5 deferred, not passed. MIG-0 remains open.
+> Current product outcomes and migration dispositions are indexed in [Product roadmap](Product-Roadmap). `level:epic` marks an outcome container with native sub-issues; do not count parent and child as separate delivery. DRAFT-M0–M7 remain open. MIG-1/2/4 are closed for scoped technical delivery; MIG-3 is superseded and MIG-5 deferred, not passed. MIG-0 remains open.
 
 # Milestones and labels
 
@@ -73,3 +73,8 @@ The Project's `Sprint` iteration field has a one-week cadence. Sprint 1 (October
 Use `Size` XS/S/M/L/XL for provisional relative complexity and uncertainty. Split L/XL before Ready. Keep Priority in the existing P0–P3 field, Status in the existing workflow field and Acceptance separate. Do not introduce duplicate sprint/status/priority labels. By Ready, retain one type label, one or two area labels, an owner, milestone and explicit acceptance criteria.
 
 See [Project workflow](Project-Workflow) and the [Sprint planning view](https://github.com/users/jack0682/projects/10/views/5) for WIP, review, retrospective and carryover rules.
+
+
+## Hierarchy is separate from work type
+
+Use exactly one hierarchy label on current product work: `level:goal`, `level:epic`, or `level:task`. These do not replace bug/enhancement/type:* labels. A Task may be an enhancement, bug, verification or maintenance change. An Epic groups Tasks; a Milestone marks acceptance; a Sprint schedules Tasks. The product goal is #25. See [Product roadmap](Product-Roadmap) for the live hierarchy and role definitions.

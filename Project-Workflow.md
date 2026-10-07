@@ -74,7 +74,7 @@ DRAFT-M0–M1 only: select/configure/save/reopen the material alignment and regr
 
 ## Views
 - [Current sprint](https://github.com/users/jack0682/projects/10/views/1): `sprint:@current`, grouped by Status.
-- [Sprint planning](https://github.com/users/jack0682/projects/10/views/5): all product issues, grouped by Sprint; assign scope, owner, Priority and Size.
+- [Sprint planning](https://github.com/users/jack0682/projects/10/views/5): executable product tasks, grouped by Sprint; assign scope, owner, Priority and Size.
 - [Product backlog](https://github.com/users/jack0682/projects/10/views/4): product issues without a Sprint.
 - [Acceptance queue](https://github.com/users/jack0682/projects/10/views/3): Review items with Pending/Rejected acceptance.
 - [Product roadmap](https://github.com/users/jack0682/projects/10/views/6): grouped by milestone; only assigned Sprint dates are plotted. Future dates remain unset.
@@ -101,3 +101,8 @@ Preserved Mac: no product build/test, Docker operations or product server. Use i
 
 Sources: docs/48_draft_product_milestones.md and docs/implementation/draft_m0_m1_execution_plan.md.
 [Repository](https://github.com/jack0682/RobotTransformation) · [Workflow guide](https://github.com/jack0682/RobotTransformation/wiki/Project-Workflow) · [Milestones and labels](https://github.com/jack0682/RobotTransformation/wiki/Milestones-and-Labels)
+
+
+## Goal, Epic and Task
+
+The final goal is recorded in #25 and Project README. Use native Goal → Epic → Task relationships, with level:* labels distinct from work type. Keep the parent outcome out of sprint estimates and delivery counts. Milestones are acceptance checkpoints, not hierarchy levels; Sprint planning contains executable tasks. [Goals & epics](https://github.com/users/jack0682/projects/10/views/7) and [Product roadmap](Product-Roadmap) expose the larger purpose.

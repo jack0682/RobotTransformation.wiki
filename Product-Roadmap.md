@@ -25,9 +25,26 @@ M2 demonstrates the full normal cycle, M4 demonstrates supported simulated opera
 
 Each milestone description now contains entry conditions and demonstrable exit criteria. The controlling requirements remain docs/48_draft_product_milestones.md, docs/46_workflow_product_experience.md and the detailed M0–M1 execution plan. Existing WF01–WF17, RF01–RF14 and PG07 requirements are not replaced by a small happy-path demo.
 
+## Tracking objects
+
+| Object | Meaning | How it is used |
+|---|---|---|
+| Project | Ongoing RX delivery workspace | One place for goals, backlog, plans and evidence links |
+| Product goal | Final measurable user outcome | #25; parent of capability epics |
+| Epic | A coherent capability or user journey | #32, #26, #19–#24; parent of executable tasks |
+| Task | A bounded implementable or verifiable change | Child issue with owner, dependency, output and checks |
+| Milestone | Acceptance checkpoint across work | DRAFT-M0–M7; entry/exit criteria and demonstration |
+| Sprint | Short planning window with one goal | Schedules leaf tasks; never an extra parent layer |
+
+Native hierarchy: **Goal → Epic → Task**. `level:goal`, `level:epic`, `level:task` describe hierarchy; bug/enhancement/type:* describe the nature of work. Priority, Status, Acceptance, Size and Sprint remain Project fields. GitHub percentages indicate issue closure, not product acceptance.
+
+Milestone and Epic are different dimensions. The initial stage/capability mapping is convenient, not a permanent one-to-one constraint. An epic can support several checkpoints; a checkpoint can require several epics. Each issue has one primary GitHub milestone; link cross-checkpoint dependencies instead of duplicating tasks.
+
+[Goals & epics view](https://github.com/users/jack0682/projects/10/views/7) shows the outcome hierarchy. Current sprint and Sprint planning show executable tasks. Future epics remain unscheduled until refined; the current milestone does not auto-start later work.
+
 ## Issue hierarchy and counting
 
-Product goal #25 contains M0 #13, M1 outcome #26, and M2–M7 outcome issues #19–#24. M1 outcome #26 contains implementation/verification/handoff #14–#18. M4 #21 contains diagnostic #11; M7 #24 contains performance #10 and SDK/distribution #12. M5 references the SDK dependency without duplicating #12.
+Product goal #25 contains capability epics #32, #26 and #19–#24. Enabling epic #32 contains M0 task #13. M1 outcome #26 contains implementation/verification/handoff #14–#18. M4 #21 contains diagnostic #11; M7 #24 contains performance #10 and SDK/distribution #12. M5 references the SDK dependency without duplicating #12.
 
 An epic is an outcome container, not an extra unit of delivery. Count leaf outcomes once; do not sum parent and child estimates, interpret a progress bar as acceptance, or create duplicate issues for different views. Later epics are XL until broken into bounded slices before Ready.
 
