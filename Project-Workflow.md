@@ -106,3 +106,14 @@ Sources: docs/48_draft_product_milestones.md and docs/implementation/draft_m0_m1
 ## Goal, Epic and Task
 
 The final goal is recorded in #25 and Project README. Use native Goal → Epic → Task relationships, with level:* labels distinct from work type. Keep the parent outcome out of sprint estimates and delivery counts. Milestones are acceptance checkpoints, not hierarchy levels; Sprint planning contains executable tasks. [Goals & epics](https://github.com/users/jack0682/projects/10/views/7) and [Product roadmap](Product-Roadmap) expose the larger purpose.
+
+
+## Keep tracking current — ongoing owner instruction (2026-10-07)
+
+Project synchronization is part of every work session and handoff. Before starting, reuse the existing task and confirm its parent, owner, scope and planned Sprint. At start, record the executing agent/host and branch. At meaningful progress or failure, link exact source/PR, actual checks, negative results, limits and next action. Mark Blocked only with a concrete dependency and unblock condition. At handoff, reconcile the issue, PR and Project to the same actual state.
+
+Review means a concrete candidate and evidence are available, not that it is merged or accepted. Required owner acceptance stays Pending; no automatic Done/Accepted on CI or merge. Record carryover explicitly, preserve original IDs/evidence and update parent Epic/milestone only against their own criteria. Never change another active task's state without checking current evidence.
+
+If a connector lacks Project permission, use the authorized GitHub UI. If updates cannot be applied, record the exact pending fields on the issue/PR and report the gap; never silently claim synchronization or broaden credentials. The issue holds scope/evidence, the PR holds source changes and the Project summarizes their state.
+
+Repository Projects already links to Project 10. Goal #25 is pinned in Issues. [PR #40](https://github.com/jack0682/RobotTransformation/pull/40) proposes durable README/CONTRIBUTING/PR-template counterparts; it is not claimed merged by this policy update. See [tracking task #39](https://github.com/jack0682/RobotTransformation/issues/39).
